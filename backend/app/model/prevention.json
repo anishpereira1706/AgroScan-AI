@@ -1,0 +1,197 @@
+[
+  {
+    "name": "Apple___Apple_scab",
+    "cause": "Fungus Venturia inaequalis. Favors cool, wet weather.",
+    "cure": "Apply fungicides. Use resistant varieties. Prune infected areas."
+  },
+  {
+    "name": "Apple___Black_rot",
+    "cause": "Caused by the fungus Botryosphaeria obtusa.",
+    "cure": "Prune infected limbs. Use protective fungicides during growth."
+  },
+  {
+    "name": "Apple___Cedar_apple_rust",
+    "cause": "Fungus Gymnosporangium juniperi-virginianae; needs juniper as alternate host.",
+    "cure": "Remove junipers nearby. Apply fungicides. Use resistant cultivars."
+  },
+  {
+    "name": "Apple___healthy",
+    "cause": "No disease detected.",
+    "cure": "Maintain optimal growing conditions and regular monitoring."
+  },
+  {
+    "name": "Background_without_leaves",
+    "cause": "No plant present in the image.",
+    "cure": "Upload a clear image of a plant leaf for accurate prediction."
+  },
+  {
+    "name": "Blueberry___healthy",
+    "cause": "No disease detected.",
+    "cure": "Ensure good irrigation and soil health."
+  },
+  {
+    "name": "Cherry___Powdery_mildew",
+    "cause": "Fungal infection caused by Podosphaera clandestina.",
+    "cure": "Apply sulfur-based fungicides. Prune affected branches."
+  },
+  {
+    "name": "Cherry___healthy",
+    "cause": "No disease detected.",
+    "cure": "Maintain good air circulation and proper watering."
+  },
+  {
+    "name": "Corn___Cercospora_leaf_spot Gray_leaf_spot",
+    "cause": "Leaf spot disease caused by fungal or bacterial infection.",
+    "cure": "Use appropriate fungicides and avoid overhead watering."
+  },
+  {
+    "name": "Corn___Common_rust",
+    "cause": "Fungal infection commonly occurring in humid conditions.",
+    "cure": "Apply fungicides early. Use rust-resistant varieties."
+  },
+  {
+    "name": "Corn___Northern_Leaf_Blight",
+    "cause": "Plant disease caused by common pathogens or unfavorable conditions.",
+    "cure": "Use disease-specific treatment and improve crop management."
+  },
+  {
+    "name": "Corn___healthy",
+    "cause": "No disease detected.",
+    "cure": "Maintain good agricultural practices for ongoing health."
+  },
+  {
+    "name": "Grape___Black_rot",
+    "cause": "Plant disease caused by common pathogens or unfavorable conditions.",
+    "cure": "Use disease-specific treatment and improve crop management."
+  },
+  {
+    "name": "Grape___Esca_(Black_Measles)",
+    "cause": "Plant disease caused by common pathogens or unfavorable conditions.",
+    "cure": "Use disease-specific treatment and improve crop management."
+  },
+  {
+    "name": "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)",
+    "cause": "Caused by fungal or bacterial pathogens attacking leaves or stems.",
+    "cure": "Remove infected parts. Use copper-based fungicides."
+  },
+  {
+    "name": "Grape___healthy",
+    "cause": "No disease detected.",
+    "cure": "Maintain good agricultural practices for ongoing health."
+  },
+  {
+    "name": "Orange___Haunglongbing_(Citrus_greening)",
+    "cause": "Plant disease caused by common pathogens or unfavorable conditions.",
+    "cure": "Use disease-specific treatment and improve crop management."
+  },
+  {
+    "name": "Peach___Bacterial_spot",
+    "cause": "Leaf spot disease caused by fungal or bacterial infection.",
+    "cure": "Use appropriate fungicides and avoid overhead watering."
+  },
+  {
+    "name": "Peach___healthy",
+    "cause": "No disease detected.",
+    "cure": "Maintain good agricultural practices for ongoing health."
+  },
+  {
+    "name": "Pepper,_bell___Bacterial_spot",
+    "cause": "Leaf spot disease caused by fungal or bacterial infection.",
+    "cure": "Use appropriate fungicides and avoid overhead watering."
+  },
+  {
+    "name": "Pepper,_bell___healthy",
+    "cause": "No disease detected.",
+    "cure": "Maintain good agricultural practices for ongoing health."
+  },
+  {
+    "name": "Potato___Early_blight",
+    "cause": "Caused by fungal or bacterial pathogens attacking leaves or stems.",
+    "cure": "Remove infected parts. Use copper-based fungicides."
+  },
+  {
+    "name": "Potato___Late_blight",
+    "cause": "Caused by fungal or bacterial pathogens attacking leaves or stems.",
+    "cure": "Remove infected parts. Use copper-based fungicides."
+  },
+  {
+    "name": "Potato___healthy",
+    "cause": "No disease detected.",
+    "cure": "Maintain good agricultural practices for ongoing health."
+  },
+  {
+    "name": "Raspberry___healthy",
+    "cause": "No disease detected.",
+    "cure": "Maintain good agricultural practices for ongoing health."
+  },
+  {
+    "name": "Soybean___healthy",
+    "cause": "No disease detected.",
+    "cure": "Maintain good agricultural practices for ongoing health."
+  },
+  {
+    "name": "Squash___Powdery_mildew",
+    "cause": "Fungal disease favored by humid, poor air circulation environments.",
+    "cure": "Apply fungicides and improve airflow."
+  },
+  {
+    "name": "Strawberry___Leaf_scorch",
+    "cause": "Plant disease caused by common pathogens or unfavorable conditions.",
+    "cure": "Use disease-specific treatment and improve crop management."
+  },
+  {
+    "name": "Strawberry___healthy",
+    "cause": "No disease detected.",
+    "cure": "Maintain good agricultural practices for ongoing health."
+  },
+  {
+    "name": "Tomato___Bacterial_spot",
+    "cause": "Leaf spot disease caused by fungal or bacterial infection.",
+    "cure": "Use appropriate fungicides and avoid overhead watering."
+  },
+  {
+    "name": "Tomato___Early_blight",
+    "cause": "Caused by fungal or bacterial pathogens attacking leaves or stems.",
+    "cure": "Remove infected parts. Use copper-based fungicides."
+  },
+  {
+    "name": "Tomato___Late_blight",
+    "cause": "Caused by fungal or bacterial pathogens attacking leaves or stems.",
+    "cure": "Remove infected parts. Use copper-based fungicides."
+  },
+  {
+    "name": "Tomato___Leaf_Mold",
+    "cause": "Plant disease caused by common pathogens or unfavorable conditions.",
+    "cure": "Use disease-specific treatment and improve crop management."
+  },
+  {
+    "name": "Tomato___Septoria_leaf_spot",
+    "cause": "Leaf spot disease caused by fungal or bacterial infection.",
+    "cure": "Use appropriate fungicides and avoid overhead watering."
+  },
+  {
+    "name": "Tomato___Spider_mites Two-spotted_spider_mite",
+    "cause": "Leaf spot disease caused by fungal or bacterial infection.",
+    "cure": "Use appropriate fungicides and avoid overhead watering."
+  },
+  {
+    "name": "Tomato___Target_Spot",
+    "cause": "Plant disease caused by common pathogens or unfavorable conditions.",
+    "cure": "Use disease-specific treatment and improve crop management."
+  },
+  {
+    "name": "Tomato___Tomato_Yellow_Leaf_Curl_Virus",
+    "cause": "Plant disease caused by common pathogens or unfavorable conditions.",
+    "cure": "Use disease-specific treatment and improve crop management."
+  },
+  {
+    "name": "Tomato___Tomato_mosaic_virus",
+    "cause": "Viral infection spread by insects like whiteflies.",
+    "cure": "Remove infected plants. Control vector insects. Use virus-resistant seeds."
+  },
+  {
+    "name": "Tomato___healthy",
+    "cause": "No disease detected.",
+    "cure": "Maintain good agricultural practices for ongoing health."
+  }
+]

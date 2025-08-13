@@ -1,0 +1,1598 @@
+{
+  "Apple___Apple_scab": {
+    "general_advice": "Use resistant varieties, ensure good air circulation, and apply preventive fungicides.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "55\u201375%",
+      "required_light": "60\u201380%",
+      "required_moisture": "35\u201355%",
+      "required_temperature": "18\u201326\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through proper pruning and spacing.",
+      "light": "Ensure adequate sunlight penetration through canopy management.",
+      "moisture": "Avoid overhead watering; use drip irrigation.",
+      "temperature": "Maintain moderate temperatures with good air circulation."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  "Apple___Black_rot": {
+    "general_advice": "Sanitize pruning tools, remove mummified fruits, and spray fungicides preventively.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Boron",
+        "Calcium",
+        "Nitrogen",
+        "Iron"
+      ],
+      "pH_range": "6.0-7.0",
+      "required_humidity": "55\u201375%",
+      "required_light": "60\u201380%",
+      "required_moisture": "35\u201355%",
+      "required_temperature": "18\u201326\u00b0C",
+      "soil_type": "Well-drained clay loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity by trimming branches and enhancing airflow.",
+      "light": "Provide filtered sunlight using orchard netting.",
+      "moisture": "Ensure proper irrigation timing. Avoid waterlogging.",
+      "temperature": "Maintain moderate temps via strategic pruning and air circulation."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        56,
+        75
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  "Apple___Cedar_apple_rust": {
+    "general_advice": "Remove nearby juniper trees, use resistant varieties, and apply fungicides during wet periods.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Iron"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "55\u201375%",
+      "required_light": "60\u201380%",
+      "required_moisture": "35\u201355%",
+      "required_temperature": "18\u201326\u00b0C",
+      "soil_type": "Well-drained clay loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Improve air circulation to reduce humidity around trees.",
+      "light": "Ensure full sun exposure for healthy growth.",
+      "moisture": "Maintain consistent but not excessive soil moisture.",
+      "temperature": "Protect from extreme temperature fluctuations."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  "Apple___healthy": {
+    "general_advice": "Maintain current growing conditions and continue regular monitoring for optimal health.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "55\u201375%",
+      "required_light": "60\u201380%",
+      "required_moisture": "35\u201355%",
+      "required_temperature": "18\u201326\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain current humidity levels with good air circulation.",
+      "light": "Continue providing adequate sunlight exposure.",
+      "moisture": "Keep consistent watering schedule.",
+      "temperature": "Maintain stable temperature conditions."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  "Background_without_leaves": {
+    "general_advice": "No plant detected. Please upload a clear image of a plant leaf for accurate analysis.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "N/A"
+      ],
+      "pH_range": "N/A",
+      "required_humidity": "N/A",
+      "required_light": "N/A",
+      "required_moisture": "N/A",
+      "required_temperature": "N/A",
+      "soil_type": "N/A"
+    },
+    "improvement_recommendations": {
+      "humidity": "Upload a clear plant image for recommendations.",
+      "light": "Upload a clear plant image for recommendations.",
+      "moisture": "Upload a clear plant image for recommendations.",
+      "temperature": "Upload a clear plant image for recommendations."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        0,
+        100
+      ],
+      "light": [
+        0,
+        100
+      ],
+      "moisture": [
+        0,
+        100
+      ],
+      "temperature": [
+        0,
+        100
+      ]
+    }
+  },
+  "Blueberry___healthy": {
+    "general_advice": "Maintain acidic soil conditions and ensure consistent moisture for optimal blueberry health.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Iron"
+      ],
+      "pH_range": "4.5\u20135.5",
+      "required_humidity": "60\u201380%",
+      "required_light": "60\u201380%",
+      "required_moisture": "50\u201370%",
+      "required_temperature": "15\u201325\u00b0C",
+      "soil_type": "Acidic, well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain moderate to high humidity for berry development.",
+      "light": "Provide full sun to partial shade for optimal growth.",
+      "moisture": "Keep soil consistently moist but well-drained.",
+      "temperature": "Protect from extreme heat and frost."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        15,
+        25
+      ]
+    }
+  },
+  "Cherry___Powdery_mildew": {
+    "general_advice": "Improve air circulation, avoid overhead watering, and apply sulfur-based fungicides.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "50\u201370%",
+      "required_light": "60\u201380%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "18\u201326\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through proper spacing and pruning.",
+      "light": "Ensure good sunlight penetration to reduce fungal growth.",
+      "moisture": "Water at soil level to avoid wetting leaves.",
+      "temperature": "Maintain moderate temperatures with good ventilation."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  "Cherry___healthy": {
+    "general_advice": "Continue current care practices and monitor for any signs of disease or pest issues.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "50\u201370%",
+      "required_light": "60\u201380%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "18\u201326\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain current humidity levels with good air circulation.",
+      "light": "Continue providing full sun exposure.",
+      "moisture": "Keep consistent watering schedule.",
+      "temperature": "Maintain stable growing conditions."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  "Corn___Cercospora_leaf_spot Gray_leaf_spot": {
+    "general_advice": "Use resistant varieties, rotate crops, and apply fungicides during humid conditions.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Zinc"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "40\u201360%",
+      "required_light": "70\u201390%",
+      "required_moisture": "35\u201355%",
+      "required_temperature": "22\u201332\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through proper plant spacing.",
+      "light": "Ensure full sun exposure for healthy growth.",
+      "moisture": "Avoid overwatering; use drip irrigation.",
+      "temperature": "Maintain warm growing conditions."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        40,
+        60
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        22,
+        32
+      ]
+    }
+  },
+  "Corn___Common_rust": {
+    "general_advice": "Plant resistant varieties and apply fungicides when rust pustules first appear.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Zinc"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "40\u201360%",
+      "required_light": "70\u201390%",
+      "required_moisture": "35\u201355%",
+      "required_temperature": "22\u201332\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain moderate humidity with good air circulation.",
+      "light": "Provide full sunlight for optimal growth.",
+      "moisture": "Water consistently but avoid leaf wetness.",
+      "temperature": "Maintain warm, stable temperatures."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        40,
+        60
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        22,
+        32
+      ]
+    }
+  },
+  "Corn___Northern_Leaf_Blight": {
+    "general_advice": "Use resistant hybrids, practice crop rotation, and apply fungicides preventively.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Zinc"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "40\u201360%",
+      "required_light": "70\u201390%",
+      "required_moisture": "35\u201355%",
+      "required_temperature": "22\u201332\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through proper field drainage.",
+      "light": "Ensure adequate sunlight penetration.",
+      "moisture": "Avoid excessive moisture on leaves.",
+      "temperature": "Maintain optimal growing temperatures."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        40,
+        60
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        22,
+        32
+      ]
+    }
+  },
+  "Corn___healthy": {
+    "general_advice": "Continue current management practices and monitor for any signs of stress or disease.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Zinc"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "40\u201360%",
+      "required_light": "70\u201390%",
+      "required_moisture": "35\u201355%",
+      "required_temperature": "22\u201332\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain current humidity levels.",
+      "light": "Continue providing full sun exposure.",
+      "moisture": "Keep consistent irrigation schedule.",
+      "temperature": "Maintain stable growing conditions."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        40,
+        60
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        22,
+        32
+      ]
+    }
+  },
+  "Grape___Black_rot": {
+    "general_advice": "Remove infected berries, improve air circulation, and apply preventive fungicides.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Magnesium"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "50\u201370%",
+      "required_light": "70\u201385%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201328\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through canopy management and spacing.",
+      "light": "Ensure good sunlight exposure for air circulation.",
+      "moisture": "Avoid overhead irrigation; use drip systems.",
+      "temperature": "Maintain moderate temperatures with good ventilation."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        28
+      ]
+    }
+  },
+  "Grape___Esca_(Black_Measles)": {
+    "general_advice": "Prune infected wood, protect pruning wounds, and maintain vine health through proper nutrition.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "50\u201370%",
+      "required_light": "70\u201385%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201328\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain moderate humidity with good air flow.",
+      "light": "Provide adequate sunlight for vine health.",
+      "moisture": "Ensure consistent but not excessive watering.",
+      "temperature": "Maintain stable growing temperatures."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        28
+      ]
+    }
+  },
+  "Grape___Leaf_blight_(Isariopsis_Leaf_Spot)": {
+    "general_advice": "Remove infected leaves, improve air circulation, and apply copper-based fungicides.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Magnesium"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "50\u201370%",
+      "required_light": "70\u201385%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201328\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through proper pruning and spacing.",
+      "light": "Ensure good sunlight penetration through canopy.",
+      "moisture": "Water at soil level to avoid wetting leaves.",
+      "temperature": "Maintain moderate temperatures with good air flow."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        28
+      ]
+    }
+  },
+  "Grape___healthy": {
+    "general_advice": "Continue current vineyard management practices and monitor for any signs of disease.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Magnesium"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "50\u201370%",
+      "required_light": "70\u201385%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201328\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain current humidity levels with good ventilation.",
+      "light": "Continue providing optimal sunlight exposure.",
+      "moisture": "Keep consistent irrigation schedule.",
+      "temperature": "Maintain stable growing conditions."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        28
+      ]
+    }
+  },
+  "Orange___Haunglongbing_(Citrus_greening)": {
+    "general_advice": "Control psyllid vectors, remove infected trees, and use certified disease-free nursery stock.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Zinc"
+      ],
+      "pH_range": "6.0\u20137.5",
+      "required_humidity": "60\u201380%",
+      "required_light": "70\u201390%",
+      "required_moisture": "45\u201365%",
+      "required_temperature": "22\u201330\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain moderate to high humidity for citrus health.",
+      "light": "Provide full sun exposure for optimal growth.",
+      "moisture": "Ensure consistent watering without waterlogging.",
+      "temperature": "Maintain warm temperatures suitable for citrus."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        22,
+        30
+      ]
+    }
+  },
+  "Peach___Bacterial_spot": {
+    "general_advice": "Use copper-based bactericides, avoid overhead irrigation, and plant resistant varieties.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "55\u201375%",
+      "required_light": "70\u201385%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201328\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through proper pruning and spacing.",
+      "light": "Ensure good air circulation and sunlight penetration.",
+      "moisture": "Water at soil level to avoid wetting leaves.",
+      "temperature": "Maintain moderate temperatures with good ventilation."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        28
+      ]
+    }
+  },
+  "Peach___healthy": {
+    "general_advice": "Continue current orchard management practices and monitor for any signs of disease or pests.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "55\u201375%",
+      "required_light": "70\u201385%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201328\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain current humidity levels with good air circulation.",
+      "light": "Continue providing optimal sunlight exposure.",
+      "moisture": "Keep consistent irrigation schedule.",
+      "temperature": "Maintain stable growing conditions."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        28
+      ]
+    }
+  },
+  "Pepper,_bell___Bacterial_spot": {
+    "general_advice": "Use copper-based bactericides, avoid overhead watering, and practice crop rotation.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "60\u201375%",
+      "required_light": "60\u201375%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "21\u201327\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through proper spacing and ventilation.",
+      "light": "Provide filtered sunlight to prevent leaf burn.",
+      "moisture": "Water at soil level using drip irrigation.",
+      "temperature": "Maintain moderate temperatures suitable for peppers."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        75
+      ],
+      "light": [
+        60,
+        75
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        21,
+        27
+      ]
+    }
+  },
+  "Pepper,_bell___healthy": {
+    "general_advice": "Continue current growing practices and monitor for optimal pepper development.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "60\u201375%",
+      "required_light": "60\u201375%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "21\u201327\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain current humidity levels.",
+      "light": "Continue providing filtered sunlight.",
+      "moisture": "Keep consistent watering schedule.",
+      "temperature": "Maintain stable growing conditions."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        75
+      ],
+      "light": [
+        60,
+        75
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        21,
+        27
+      ]
+    }
+  },
+  "Potato___Early_blight": {
+    "general_advice": "Use certified seed potatoes, practice crop rotation, and apply fungicides preventively.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Magnesium"
+      ],
+      "pH_range": "5.0\u20136.0",
+      "required_humidity": "85\u201395%",
+      "required_light": "40\u201360%",
+      "required_moisture": "50\u201370%",
+      "required_temperature": "16\u201322\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "High humidity is favorable, but ensure good air circulation.",
+      "light": "Partial sunlight preferred; avoid intense direct light.",
+      "moisture": "Maintain consistent soil moisture without waterlogging.",
+      "temperature": "Grow during cooler seasons for optimal development."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        85,
+        95
+      ],
+      "light": [
+        40,
+        60
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        16,
+        22
+      ]
+    }
+  },
+  "Potato___Late_blight": {
+    "general_advice": "Use certified seeds, ensure proper drainage, and monitor for early symptoms.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Phosphorus",
+        "Potassium",
+        "Magnesium",
+        "Zinc"
+      ],
+      "pH_range": "5.0\u20136.0",
+      "required_humidity": "85\u201395%",
+      "required_light": "40\u201360%",
+      "required_moisture": "50\u201370%",
+      "required_temperature": "16\u201322\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "High humidity is favorable, but ensure air circulation.",
+      "light": "Partial sunlight preferred; avoid prolonged intense light.",
+      "moisture": "Maintain consistent soil moisture, avoid overwatering.",
+      "temperature": "Grow during cooler seasons or use shade nets in hot climates."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        85,
+        95
+      ],
+      "light": [
+        40,
+        60
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        16,
+        22
+      ]
+    }
+  },
+  "Potato___healthy": {
+    "general_advice": "Continue current growing practices and monitor for any signs of disease or pest issues.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Magnesium"
+      ],
+      "pH_range": "5.0\u20136.0",
+      "required_humidity": "85\u201395%",
+      "required_light": "40\u201360%",
+      "required_moisture": "50\u201370%",
+      "required_temperature": "16\u201322\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain high humidity levels suitable for potatoes.",
+      "light": "Continue providing partial sunlight.",
+      "moisture": "Keep consistent soil moisture levels.",
+      "temperature": "Maintain cool growing conditions."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        85,
+        95
+      ],
+      "light": [
+        40,
+        60
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        16,
+        22
+      ]
+    }
+  },
+  "Raspberry___healthy": {
+    "general_advice": "Continue current care practices and maintain optimal growing conditions for raspberry health.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Iron"
+      ],
+      "pH_range": "5.5\u20136.5",
+      "required_humidity": "60\u201380%",
+      "required_light": "60\u201380%",
+      "required_moisture": "50\u201370%",
+      "required_temperature": "15\u201325\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain moderate to high humidity for berry development.",
+      "light": "Provide full sun to partial shade.",
+      "moisture": "Keep soil consistently moist but well-drained.",
+      "temperature": "Maintain cool to moderate temperatures."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        15,
+        25
+      ]
+    }
+  },
+  "Soybean___healthy": {
+    "general_advice": "Continue current management practices and monitor for any signs of disease or nutrient deficiency.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Phosphorus",
+        "Potassium",
+        "Calcium",
+        "Magnesium"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "60\u201380%",
+      "required_light": "70\u201390%",
+      "required_moisture": "45\u201365%",
+      "required_temperature": "20\u201330\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain moderate to high humidity for optimal growth.",
+      "light": "Provide full sunlight for maximum photosynthesis.",
+      "moisture": "Ensure consistent moisture during pod filling.",
+      "temperature": "Maintain warm growing conditions."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  "Squash___Powdery_mildew": {
+    "general_advice": "Improve air circulation, avoid overhead watering, and apply sulfur-based fungicides.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20137.0",
+      "required_humidity": "50\u201370%",
+      "required_light": "70\u201385%",
+      "required_moisture": "45\u201365%",
+      "required_temperature": "22\u201328\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through proper spacing and ventilation.",
+      "light": "Ensure good sunlight exposure for healthy growth.",
+      "moisture": "Water at soil level to avoid wetting leaves.",
+      "temperature": "Maintain warm temperatures with good air flow."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        22,
+        28
+      ]
+    }
+  },
+  "Strawberry___Leaf_scorch": {
+    "general_advice": "Remove infected leaves, improve air circulation, and apply appropriate fungicides.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "5.5\u20136.5",
+      "required_humidity": "60\u201380%",
+      "required_light": "60\u201380%",
+      "required_moisture": "50\u201370%",
+      "required_temperature": "15\u201325\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through proper spacing and mulching.",
+      "light": "Provide adequate sunlight with some afternoon shade.",
+      "moisture": "Water at soil level to avoid wetting leaves.",
+      "temperature": "Maintain cool to moderate temperatures."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        15,
+        25
+      ]
+    }
+  },
+  "Strawberry___healthy": {
+    "general_advice": "Continue current growing practices and maintain optimal conditions for strawberry production.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "5.5\u20136.5",
+      "required_humidity": "60\u201380%",
+      "required_light": "60\u201380%",
+      "required_moisture": "50\u201370%",
+      "required_temperature": "15\u201325\u00b0C",
+      "soil_type": "Well-drained sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain current humidity levels suitable for strawberries.",
+      "light": "Continue providing optimal sunlight exposure.",
+      "moisture": "Keep consistent soil moisture levels.",
+      "temperature": "Maintain cool to moderate growing conditions."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        15,
+        25
+      ]
+    }
+  },
+  "Tomato___Bacterial_spot": {
+    "general_advice": "Use copper-based bactericides, avoid overhead watering, and practice crop rotation.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "60\u201380%",
+      "required_light": "50\u201370%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201330\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through proper spacing and ventilation.",
+      "light": "Provide filtered sunlight to prevent leaf stress.",
+      "moisture": "Water at soil level using drip irrigation.",
+      "temperature": "Maintain moderate temperatures suitable for tomatoes."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  "Tomato___Early_blight": {
+    "general_advice": "Rotate crops annually and remove infected leaves to prevent fungal spread.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "60\u201380%",
+      "required_light": "50\u201370%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201330\u00b0C",
+      "soil_type": "Loamy or sandy loam"
+    },
+    "improvement_recommendations": {
+      "humidity": "Avoid overhead irrigation; increase spacing for airflow.",
+      "light": "Avoid excessive direct sunlight during noon hours.",
+      "moisture": "Water deeply but less frequently. Use drip irrigation.",
+      "temperature": "Use mulch to reduce soil temperature and retain moisture."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  "Tomato___Late_blight": {
+    "general_advice": "Use resistant varieties, ensure good drainage, and apply preventive fungicides.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "60\u201380%",
+      "required_light": "50\u201370%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201330\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through improved air circulation.",
+      "light": "Provide adequate sunlight without excessive heat.",
+      "moisture": "Avoid overwatering; ensure good drainage.",
+      "temperature": "Maintain moderate temperatures with good ventilation."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  "Tomato___Leaf_Mold": {
+    "general_advice": "Improve ventilation, reduce humidity, and apply appropriate fungicides.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "60\u201380%",
+      "required_light": "50\u201370%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201330\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through better ventilation and spacing.",
+      "light": "Ensure adequate light penetration through canopy.",
+      "moisture": "Water at soil level to avoid leaf wetness.",
+      "temperature": "Maintain moderate temperatures with good air flow."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  "Tomato___Septoria_leaf_spot": {
+    "general_advice": "Remove infected leaves, improve air circulation, and apply fungicides preventively.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "60\u201380%",
+      "required_light": "50\u201370%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201330\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Reduce humidity through proper plant spacing.",
+      "light": "Provide adequate sunlight for healthy growth.",
+      "moisture": "Use drip irrigation to avoid wetting leaves.",
+      "temperature": "Maintain stable growing temperatures."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  "Tomato___Spider_mites Two-spotted_spider_mite": {
+    "general_advice": "Increase humidity, use predatory mites, and apply miticides if necessary.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "60\u201380%",
+      "required_light": "50\u201370%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201330\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Increase humidity to discourage spider mite activity.",
+      "light": "Provide adequate but not excessive light.",
+      "moisture": "Maintain consistent soil moisture levels.",
+      "temperature": "Avoid excessive heat which favors spider mites."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  "Tomato___Target_Spot": {
+    "general_advice": "Use resistant varieties, practice crop rotation, and apply fungicides preventively.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "60\u201380%",
+      "required_light": "50\u201370%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201330\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Manage humidity through proper ventilation.",
+      "light": "Ensure good sunlight exposure for plant health.",
+      "moisture": "Water consistently but avoid overwatering.",
+      "temperature": "Maintain optimal growing temperatures."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  "Tomato___Tomato_Yellow_Leaf_Curl_Virus": {
+    "general_advice": "Control whitefly vectors, use resistant varieties, and remove infected plants.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "60\u201380%",
+      "required_light": "50\u201370%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201330\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain moderate humidity levels.",
+      "light": "Provide adequate sunlight for plant vigor.",
+      "moisture": "Ensure consistent watering for plant health.",
+      "temperature": "Maintain stable temperatures to reduce plant stress."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  "Tomato___Tomato_mosaic_virus": {
+    "general_advice": "Use virus-free seeds, control insect vectors, and remove infected plants immediately.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "60\u201380%",
+      "required_light": "50\u201370%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201330\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain optimal humidity for plant health.",
+      "light": "Provide adequate sunlight without stress.",
+      "moisture": "Keep consistent soil moisture levels.",
+      "temperature": "Maintain stable growing conditions."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  "Tomato___healthy": {
+    "general_advice": "Continue current growing practices and monitor for any signs of disease or pest issues.",
+    "ideal_soil_profile": {
+      "nutrient_requirements": [
+        "Nitrogen",
+        "Phosphorus",
+        "Potassium",
+        "Calcium"
+      ],
+      "pH_range": "6.0\u20136.8",
+      "required_humidity": "60\u201380%",
+      "required_light": "50\u201370%",
+      "required_moisture": "40\u201360%",
+      "required_temperature": "20\u201330\u00b0C",
+      "soil_type": "Well-drained loamy soil"
+    },
+    "improvement_recommendations": {
+      "humidity": "Maintain current humidity levels suitable for tomatoes.",
+      "light": "Continue providing optimal sunlight exposure.",
+      "moisture": "Keep consistent watering schedule.",
+      "temperature": "Maintain stable growing conditions."
+    },
+    "optimal_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  }
+}

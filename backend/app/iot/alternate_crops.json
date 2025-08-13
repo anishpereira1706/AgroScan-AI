@@ -1,0 +1,2026 @@
+[
+  {
+    "name": "Tomato",
+    "reason": "Performs well in balanced soil with moderate moisture and sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Potato",
+    "reason": "Grows best in cool, moist environments with diffused light.",
+    "suitable_conditions": {
+      "humidity": [
+        85,
+        95
+      ],
+      "light": [
+        40,
+        60
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        16,
+        22
+      ]
+    }
+  },
+  {
+    "name": "Corn",
+    "reason": "Thrives in well-lit areas with low to moderate humidity.",
+    "suitable_conditions": {
+      "humidity": [
+        40,
+        60
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        22,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Grape",
+    "reason": "Prefers warm, slightly dry soils with good sunlight exposure.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        30,
+        50
+      ],
+      "temperature": [
+        18,
+        28
+      ]
+    }
+  },
+  {
+    "name": "Strawberry",
+    "reason": "Ideal for loamy soils with moderate sun and moisture.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  {
+    "name": "Soybean",
+    "reason": "Performs well in balanced moisture and light conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Apple",
+    "reason": "Needs moderate climate and good sunlight, not too wet.",
+    "suitable_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  {
+    "name": "Pepper, bell",
+    "reason": "Grows well in moderately warm climates with filtered sun.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        75
+      ],
+      "light": [
+        60,
+        75
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        21,
+        27
+      ]
+    }
+  },
+  {
+    "name": "Rice",
+    "reason": "Thrives in high humidity and moisture conditions with warm temperatures.",
+    "suitable_conditions": {
+      "humidity": [
+        80,
+        95
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        70,
+        90
+      ],
+      "temperature": [
+        25,
+        35
+      ]
+    }
+  },
+  {
+    "name": "Wheat",
+    "reason": "Grows well in moderate conditions with good sunlight and cool temperatures.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        15,
+        25
+      ]
+    }
+  },
+  {
+    "name": "Barley",
+    "reason": "Tolerates cooler conditions and moderate moisture levels.",
+    "suitable_conditions": {
+      "humidity": [
+        45,
+        65
+      ],
+      "light": [
+        65,
+        85
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        12,
+        22
+      ]
+    }
+  },
+  {
+    "name": "Oats",
+    "reason": "Prefers cool, moist conditions with moderate sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        55,
+        75
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        10,
+        20
+      ]
+    }
+  },
+  {
+    "name": "Lettuce",
+    "reason": "Grows best in cool conditions with consistent moisture and partial shade.",
+    "suitable_conditions": {
+      "humidity": [
+        70,
+        85
+      ],
+      "light": [
+        40,
+        60
+      ],
+      "moisture": [
+        60,
+        80
+      ],
+      "temperature": [
+        15,
+        22
+      ]
+    }
+  },
+  {
+    "name": "Spinach",
+    "reason": "Thrives in cool weather with high moisture and moderate light.",
+    "suitable_conditions": {
+      "humidity": [
+        65,
+        85
+      ],
+      "light": [
+        45,
+        65
+      ],
+      "moisture": [
+        55,
+        75
+      ],
+      "temperature": [
+        12,
+        20
+      ]
+    }
+  },
+  {
+    "name": "Carrot",
+    "reason": "Prefers well-drained soil with moderate conditions and good sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "name": "Onion",
+    "reason": "Grows well in moderate moisture with good sunlight and cool to warm temperatures.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        65,
+        85
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  {
+    "name": "Cabbage",
+    "reason": "Prefers cool conditions with consistent moisture and moderate sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        65,
+        80
+      ],
+      "light": [
+        55,
+        75
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        15,
+        23
+      ]
+    }
+  },
+  {
+    "name": "Broccoli",
+    "reason": "Thrives in cool weather with high moisture and moderate light conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        70,
+        85
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        55,
+        75
+      ],
+      "temperature": [
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "name": "Cauliflower",
+    "reason": "Prefers cool conditions with consistent moisture and filtered sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        70,
+        85
+      ],
+      "light": [
+        45,
+        65
+      ],
+      "moisture": [
+        55,
+        75
+      ],
+      "temperature": [
+        15,
+        22
+      ]
+    }
+  },
+  {
+    "name": "Cucumber",
+    "reason": "Grows well in warm, humid conditions with good sunlight and moisture.",
+    "suitable_conditions": {
+      "humidity": [
+        70,
+        85
+      ],
+      "light": [
+        65,
+        80
+      ],
+      "moisture": [
+        60,
+        80
+      ],
+      "temperature": [
+        22,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Zucchini",
+    "reason": "Thrives in warm conditions with moderate to high moisture and good sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        20,
+        28
+      ]
+    }
+  },
+  {
+    "name": "Pumpkin",
+    "reason": "Requires warm temperatures with moderate moisture and full sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        75,
+        90
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        22,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Eggplant",
+    "reason": "Prefers warm, humid conditions with good sunlight and consistent moisture.",
+    "suitable_conditions": {
+      "humidity": [
+        65,
+        80
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        24,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Okra",
+    "reason": "Thrives in hot, humid conditions with full sunlight and moderate moisture.",
+    "suitable_conditions": {
+      "humidity": [
+        70,
+        90
+      ],
+      "light": [
+        80,
+        95
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        26,
+        35
+      ]
+    }
+  },
+  {
+    "name": "Sweet Potato",
+    "reason": "Grows well in warm, humid conditions with good drainage and sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        65,
+        85
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        24,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Radish",
+    "reason": "Prefers cool conditions with consistent moisture and moderate sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        55,
+        75
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        14,
+        22
+      ]
+    }
+  },
+  {
+    "name": "Turnip",
+    "reason": "Grows best in cool weather with moderate moisture and good sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        12,
+        20
+      ]
+    }
+  },
+  {
+    "name": "Beet",
+    "reason": "Tolerates cool conditions with moderate moisture and good sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        15,
+        23
+      ]
+    }
+  },
+  {
+    "name": "Kale",
+    "reason": "Thrives in cool weather with high moisture and moderate light.",
+    "suitable_conditions": {
+      "humidity": [
+        70,
+        85
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        55,
+        75
+      ],
+      "temperature": [
+        12,
+        20
+      ]
+    }
+  },
+  {
+    "name": "Swiss Chard",
+    "reason": "Grows well in moderate conditions with consistent moisture.",
+    "suitable_conditions": {
+      "humidity": [
+        65,
+        80
+      ],
+      "light": [
+        55,
+        75
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "name": "Peas",
+    "reason": "Prefers cool conditions with moderate moisture and good sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        14,
+        22
+      ]
+    }
+  },
+  {
+    "name": "Green Beans",
+    "reason": "Grows well in warm conditions with moderate moisture and sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        75
+      ],
+      "light": [
+        65,
+        80
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        20,
+        28
+      ]
+    }
+  },
+  {
+    "name": "Lima Beans",
+    "reason": "Thrives in warm, humid conditions with good sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        65,
+        80
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        22,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Sunflower",
+    "reason": "Requires full sunlight with moderate moisture and warm temperatures.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        80,
+        95
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        22,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Canola",
+    "reason": "Grows well in cool conditions with moderate moisture and good sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        65,
+        85
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        15,
+        25
+      ]
+    }
+  },
+  {
+    "name": "Flax",
+    "reason": "Prefers cool, moist conditions with moderate sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        55,
+        75
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "name": "Millet",
+    "reason": "Tolerates hot, dry conditions with full sunlight and low moisture.",
+    "suitable_conditions": {
+      "humidity": [
+        40,
+        60
+      ],
+      "light": [
+        80,
+        95
+      ],
+      "moisture": [
+        25,
+        45
+      ],
+      "temperature": [
+        25,
+        35
+      ]
+    }
+  },
+  {
+    "name": "Sorghum",
+    "reason": "Drought-tolerant crop that thrives in hot conditions with full sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        45,
+        65
+      ],
+      "light": [
+        80,
+        95
+      ],
+      "moisture": [
+        30,
+        50
+      ],
+      "temperature": [
+        26,
+        35
+      ]
+    }
+  },
+  {
+    "name": "Quinoa",
+    "reason": "Adaptable crop that grows in moderate conditions with good drainage.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        65,
+        85
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  {
+    "name": "Amaranth",
+    "reason": "Heat-tolerant crop that grows well in warm conditions with moderate moisture.",
+    "suitable_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        22,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Buckwheat",
+    "reason": "Fast-growing crop that tolerates poor soil and cool conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "name": "Watermelon",
+    "reason": "Requires warm temperatures with moderate moisture and full sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        75,
+        90
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        24,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Cantaloupe",
+    "reason": "Thrives in warm conditions with good drainage and full sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        75,
+        90
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        22,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Basil",
+    "reason": "Aromatic herb that grows well in warm, humid conditions with good sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        65,
+        80
+      ],
+      "light": [
+        65,
+        80
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        20,
+        28
+      ]
+    }
+  },
+  {
+    "name": "Cilantro",
+    "reason": "Cool-season herb that prefers moderate conditions with partial shade.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        45,
+        65
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "name": "Parsley",
+    "reason": "Hardy herb that grows well in cool to moderate conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        65,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        55,
+        75
+      ],
+      "temperature": [
+        15,
+        23
+      ]
+    }
+  },
+  {
+    "name": "Mint",
+    "reason": "Thrives in moist conditions with partial shade and cool temperatures.",
+    "suitable_conditions": {
+      "humidity": [
+        70,
+        90
+      ],
+      "light": [
+        40,
+        60
+      ],
+      "moisture": [
+        60,
+        80
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  {
+    "name": "Mustard",
+    "reason": "Popular rabi crop in North India, grows well in cool, dry conditions with moderate sunlight.",
+    "suitable_conditions": {
+      "humidity": [
+        45,
+        65
+      ],
+      "light": [
+        65,
+        85
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        15,
+        25
+      ]
+    }
+  },
+  {
+    "name": "Chickpea (Chana)",
+    "reason": "Major pulse crop in India, drought-tolerant and grows well in cool, dry conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        40,
+        60
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        30,
+        50
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  {
+    "name": "Pigeon Pea (Arhar/Tur)",
+    "reason": "Important kharif pulse crop, drought-resistant and suitable for semi-arid regions.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        75,
+        90
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        22,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Black Gram (Urad)",
+    "reason": "Nutritious pulse crop, grows well in warm conditions with moderate moisture.",
+    "suitable_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        65,
+        85
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        24,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Green Gram (Moong)",
+    "reason": "Fast-growing pulse crop, suitable for both kharif and summer seasons.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        25,
+        35
+      ]
+    }
+  },
+  {
+    "name": "Lentil (Masoor)",
+    "reason": "Cool-season pulse crop, popular in North and Central India.",
+    "suitable_conditions": {
+      "humidity": [
+        45,
+        65
+      ],
+      "light": [
+        65,
+        85
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        16,
+        24
+      ]
+    }
+  },
+  {
+    "name": "Field Pea (Matar)",
+    "reason": "Cool-season legume crop, grows well in North Indian plains.",
+    "suitable_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        14,
+        22
+      ]
+    }
+  },
+  {
+    "name": "Sesame (Til)",
+    "reason": "Oilseed crop suitable for hot, dry conditions, popular in Rajasthan and Gujarat.",
+    "suitable_conditions": {
+      "humidity": [
+        40,
+        60
+      ],
+      "light": [
+        80,
+        95
+      ],
+      "moisture": [
+        25,
+        45
+      ],
+      "temperature": [
+        26,
+        35
+      ]
+    }
+  },
+  {
+    "name": "Groundnut (Peanut)",
+    "reason": "Major oilseed crop in Gujarat, Andhra Pradesh, and Tamil Nadu.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        22,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Safflower",
+    "reason": "Drought-tolerant oilseed crop, suitable for Maharashtra and Karnataka.",
+    "suitable_conditions": {
+      "humidity": [
+        35,
+        55
+      ],
+      "light": [
+        75,
+        95
+      ],
+      "moisture": [
+        25,
+        45
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Cotton",
+    "reason": "Major cash crop in Gujarat, Maharashtra, and Andhra Pradesh, requires warm conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        75,
+        90
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        24,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Sugarcane",
+    "reason": "Important cash crop in UP, Maharashtra, and Karnataka, requires high moisture and warmth.",
+    "suitable_conditions": {
+      "humidity": [
+        75,
+        90
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        70,
+        90
+      ],
+      "temperature": [
+        26,
+        35
+      ]
+    }
+  },
+  {
+    "name": "Jute",
+    "reason": "Fiber crop popular in West Bengal and Assam, thrives in hot, humid conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        80,
+        95
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        75,
+        90
+      ],
+      "temperature": [
+        25,
+        35
+      ]
+    }
+  },
+  {
+    "name": "Turmeric",
+    "reason": "Important spice crop in Andhra Pradesh and Tamil Nadu, requires warm, humid conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        70,
+        90
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        60,
+        80
+      ],
+      "temperature": [
+        24,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Ginger",
+    "reason": "Spice crop popular in Kerala and Northeast India, prefers shade and high moisture.",
+    "suitable_conditions": {
+      "humidity": [
+        75,
+        90
+      ],
+      "light": [
+        40,
+        60
+      ],
+      "moisture": [
+        70,
+        85
+      ],
+      "temperature": [
+        22,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Coriander",
+    "reason": "Popular spice crop in Rajasthan and Gujarat, grows well in cool, dry conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        45,
+        65
+      ],
+      "light": [
+        65,
+        85
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  {
+    "name": "Cumin (Jeera)",
+    "reason": "Major spice crop in Rajasthan and Gujarat, drought-tolerant and heat-resistant.",
+    "suitable_conditions": {
+      "humidity": [
+        35,
+        55
+      ],
+      "light": [
+        75,
+        95
+      ],
+      "moisture": [
+        25,
+        45
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Fenugreek (Methi)",
+    "reason": "Spice and leafy vegetable crop, popular in Rajasthan and Gujarat.",
+    "suitable_conditions": {
+      "humidity": [
+        45,
+        65
+      ],
+      "light": [
+        65,
+        85
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        16,
+        26
+      ]
+    }
+  },
+  {
+    "name": "Fennel (Saunf)",
+    "reason": "Aromatic spice crop grown in Gujarat and Rajasthan, requires cool, dry conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        40,
+        60
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        30,
+        50
+      ],
+      "temperature": [
+        15,
+        25
+      ]
+    }
+  },
+  {
+    "name": "Cardamom",
+    "reason": "High-value spice crop from Western Ghats, requires shade and high humidity.",
+    "suitable_conditions": {
+      "humidity": [
+        80,
+        95
+      ],
+      "light": [
+        30,
+        50
+      ],
+      "moisture": [
+        70,
+        90
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  {
+    "name": "Finger Millet (Ragi)",
+    "reason": "Nutritious millet crop popular in Karnataka and Tamil Nadu, drought-resistant.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        70,
+        90
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        22,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Pearl Millet (Bajra)",
+    "reason": "Drought-tolerant millet crop popular in Rajasthan and Gujarat.",
+    "suitable_conditions": {
+      "humidity": [
+        40,
+        60
+      ],
+      "light": [
+        80,
+        95
+      ],
+      "moisture": [
+        25,
+        45
+      ],
+      "temperature": [
+        26,
+        36
+      ]
+    }
+  },
+  {
+    "name": "Foxtail Millet",
+    "reason": "Ancient grain suitable for semi-arid regions, popular in South India.",
+    "suitable_conditions": {
+      "humidity": [
+        45,
+        65
+      ],
+      "light": [
+        75,
+        90
+      ],
+      "moisture": [
+        30,
+        50
+      ],
+      "temperature": [
+        24,
+        34
+      ]
+    }
+  },
+  {
+    "name": "Bottle Gourd (Lauki)",
+    "reason": "Popular vegetable crop across India, grows well in warm, humid conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        65,
+        85
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        55,
+        75
+      ],
+      "temperature": [
+        22,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Bitter Gourd (Karela)",
+    "reason": "Medicinal vegetable crop, thrives in hot, humid conditions across India.",
+    "suitable_conditions": {
+      "humidity": [
+        70,
+        85
+      ],
+      "light": [
+        65,
+        80
+      ],
+      "moisture": [
+        55,
+        75
+      ],
+      "temperature": [
+        24,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Ridge Gourd (Turai)",
+    "reason": "Popular summer vegetable in North and Central India.",
+    "suitable_conditions": {
+      "humidity": [
+        65,
+        80
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        50,
+        70
+      ],
+      "temperature": [
+        25,
+        33
+      ]
+    }
+  },
+  {
+    "name": "Snake Gourd",
+    "reason": "Long vegetable crop popular in South India, requires warm, humid conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        70,
+        85
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        60,
+        80
+      ],
+      "temperature": [
+        24,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Drumstick (Moringa)",
+    "reason": "Nutritious tree vegetable, drought-tolerant and popular across India.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        75,
+        90
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        25,
+        35
+      ]
+    }
+  },
+  {
+    "name": "Cluster Beans (Guar)",
+    "reason": "Drought-tolerant legume crop, popular in Rajasthan and Haryana.",
+    "suitable_conditions": {
+      "humidity": [
+        45,
+        65
+      ],
+      "light": [
+        75,
+        90
+      ],
+      "moisture": [
+        30,
+        50
+      ],
+      "temperature": [
+        24,
+        34
+      ]
+    }
+  },
+  {
+    "name": "Indian Spinach (Palak)",
+    "reason": "Leafy green vegetable, grows well in cool to moderate conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        65,
+        80
+      ],
+      "light": [
+        50,
+        70
+      ],
+      "moisture": [
+        55,
+        75
+      ],
+      "temperature": [
+        16,
+        26
+      ]
+    }
+  },
+  {
+    "name": "Amaranth Leaves (Chaulai)",
+    "reason": "Nutritious leafy vegetable, heat-tolerant and popular across India.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        80
+      ],
+      "light": [
+        65,
+        85
+      ],
+      "moisture": [
+        45,
+        65
+      ],
+      "temperature": [
+        22,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Fenugreek Leaves (Methi)",
+    "reason": "Popular leafy vegetable and spice, grows well in cool, dry conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        60,
+        80
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        18,
+        26
+      ]
+    }
+  },
+  {
+    "name": "Jaggery Palm",
+    "reason": "Traditional sugar crop in South India, requires warm, humid conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        70,
+        90
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        60,
+        80
+      ],
+      "temperature": [
+        26,
+        34
+      ]
+    }
+  },
+  {
+    "name": "Coconut",
+    "reason": "Major plantation crop in coastal areas, requires high humidity and warmth.",
+    "suitable_conditions": {
+      "humidity": [
+        75,
+        90
+      ],
+      "light": [
+        70,
+        85
+      ],
+      "moisture": [
+        65,
+        85
+      ],
+      "temperature": [
+        26,
+        34
+      ]
+    }
+  },
+  {
+    "name": "Areca Nut (Supari)",
+    "reason": "Plantation crop in Western Ghats, requires shade and high humidity.",
+    "suitable_conditions": {
+      "humidity": [
+        80,
+        95
+      ],
+      "light": [
+        40,
+        60
+      ],
+      "moisture": [
+        70,
+        90
+      ],
+      "temperature": [
+        22,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Tamarind",
+    "reason": "Traditional tree crop in South India, drought-tolerant once established.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        75,
+        90
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        24,
+        34
+      ]
+    }
+  },
+  {
+    "name": "Neem",
+    "reason": "Medicinal tree crop, extremely drought-tolerant and heat-resistant.",
+    "suitable_conditions": {
+      "humidity": [
+        40,
+        70
+      ],
+      "light": [
+        80,
+        95
+      ],
+      "moisture": [
+        25,
+        50
+      ],
+      "temperature": [
+        25,
+        40
+      ]
+    }
+  },
+  {
+    "name": "Castor",
+    "reason": "Industrial oilseed crop popular in Gujarat and Rajasthan, drought-tolerant.",
+    "suitable_conditions": {
+      "humidity": [
+        45,
+        65
+      ],
+      "light": [
+        75,
+        95
+      ],
+      "moisture": [
+        30,
+        50
+      ],
+      "temperature": [
+        22,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Niger Seed",
+    "reason": "Oilseed crop suitable for marginal lands, popular in tribal areas.",
+    "suitable_conditions": {
+      "humidity": [
+        55,
+        75
+      ],
+      "light": [
+        65,
+        85
+      ],
+      "moisture": [
+        40,
+        60
+      ],
+      "temperature": [
+        20,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Linseed",
+    "reason": "Cool-season oilseed crop, popular in Madhya Pradesh and Uttar Pradesh.",
+    "suitable_conditions": {
+      "humidity": [
+        50,
+        70
+      ],
+      "light": [
+        65,
+        85
+      ],
+      "moisture": [
+        35,
+        55
+      ],
+      "temperature": [
+        16,
+        26
+      ]
+    }
+  },
+  {
+    "name": "Cactus Pear",
+    "reason": "Extremely drought-tolerant, thrives in very low moisture and high humidity conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        70,
+        95
+      ],
+      "light": [
+        20,
+        40
+      ],
+      "moisture": [
+        0,
+        20
+      ],
+      "temperature": [
+        25,
+        35
+      ]
+    }
+  },
+  {
+    "name": "Aloe Vera",
+    "reason": "Medicinal plant that requires minimal water and can grow in low light conditions.",
+    "suitable_conditions": {
+      "humidity": [
+        60,
+        95
+      ],
+      "light": [
+        10,
+        30
+      ],
+      "moisture": [
+        0,
+        15
+      ],
+      "temperature": [
+        20,
+        35
+      ]
+    }
+  },
+  {
+    "name": "Snake Plant",
+    "reason": "Hardy indoor plant that tolerates very low light and minimal watering.",
+    "suitable_conditions": {
+      "humidity": [
+        80,
+        95
+      ],
+      "light": [
+        5,
+        25
+      ],
+      "moisture": [
+        0,
+        10
+      ],
+      "temperature": [
+        18,
+        32
+      ]
+    }
+  },
+  {
+    "name": "Moss",
+    "reason": "Thrives in high humidity with very low light and minimal soil moisture.",
+    "suitable_conditions": {
+      "humidity": [
+        85,
+        98
+      ],
+      "light": [
+        1,
+        15
+      ],
+      "moisture": [
+        0,
+        5
+      ],
+      "temperature": [
+        15,
+        30
+      ]
+    }
+  },
+  {
+    "name": "Air Plants (Tillandsia)",
+    "reason": "Epiphytic plants that absorb moisture from air, require no soil moisture.",
+    "suitable_conditions": {
+      "humidity": [
+        90,
+        98
+      ],
+      "light": [
+        10,
+        30
+      ],
+      "moisture": [
+        0,
+        0
+      ],
+      "temperature": [
+        20,
+        32
+      ]
+    }
+  }
+]
